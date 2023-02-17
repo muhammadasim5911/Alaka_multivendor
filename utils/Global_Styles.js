@@ -1,0 +1,173 @@
+import { StyleSheet } from "react-native";
+import Global_Colors from "./Global_Colors";
+
+export default StyleSheet.create({
+  Container: {
+    flex: 1,
+    backgroundColor: "#F8F8FF",
+  },
+  Circular_View: {
+    width: 126,
+    height: 126,
+    borderRadius: 126 / 2,
+    overflow: "hidden",
+    backgroundColor: "white",
+    shadowColor: Global_Colors.dropshedow,
+    shadowOpacity: 0.3,
+    shadowOffset: {
+      width: 145,
+      height: 145,
+    },
+    shadowRadius: 126 / 2, // <- Radius of the shadow
+    elevation: 30,
+    zIndex: 1,
+    justifyContent: "center",
+    alignContent: "center",
+    alignItems: "center",
+  },
+  circularimg: {
+    width: 70,
+    height: 70,
+    borderRadius: 70 / 2,
+    overflow: "hidden",
+    alignSelf: "center",
+    alignContent: "center",
+    justifyContent: "center",
+    zIndex: 1,
+    borderWidth: 2,
+    borderColor: Global_Colors.Green,
+  },
+  ButtonMain: {
+    marginTop: 20,
+    height: 50,
+    borderColor: "black",
+    borderRadius: 4,
+    backgroundColor: Global_Colors.Green,
+    width: 286,
+    alignContent: "center",
+    alignItems: "center",
+    alignSelf: "center",
+    padding: 10,
+  },
+  ButtonViewOrder: {
+    marginTop: 5,
+    height: 28,
+    borderColor: "black",
+    borderRadius: 4,
+    backgroundColor: Global_Colors.Green,
+    width: 100,
+    alignContent: "center",
+    alignItems: "center",
+    alignSelf: "center",
+    justifyContent: "center",
+  },
+  ButtonSocial: {
+    marginTop: 20,
+    height: 48,
+    borderColor: "#D4D4EC",
+    borderRadius: 4,
+    backgroundColor: "white",
+    width: 133,
+    borderWidth: 0.2,
+    alignContent: "center",
+    alignItems: "center",
+    alignSelf: "center",
+    justifyContent: "center",
+    padding: 10,
+  },
+  ButtonTextMain: {
+    color: "white",
+    fontSize: 17,
+    fontFamily: "Poppins_500Medium",
+    paddingLeft: "2%",
+  },
+  ButtonTextViewOrder: {
+    color: "white",
+    fontSize: 11,
+    paddingLeft: "2%",
+    alignSelf: "center",
+  },
+  ButtonTextSocial: {
+    color: "black",
+    fontSize: 17,
+    fontFamily: "Poppins_500Medium",
+    paddingLeft: "4%",
+  },
+  Flex_One: {
+    flex: 1,
+  },
+  flexdirection_Row: {
+    flexDirection: "row",
+  },
+  CardView_Global: {
+    flex: 1.5,
+    borderTopRightRadius: 50,
+    borderTopLeftRadius: 50,
+    backgroundColor: "white",
+    shadowColor: Global_Colors.dropshedow,
+
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.9,
+    shadowRadius: 8,
+    elevation: 20,
+  },
+  CardView_View_Order: {
+    borderRadius: 6,
+    height: 248,
+    width: 156,
+    backgroundColor: "white",
+    shadowColor: Global_Colors.dropshedow,
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.9,
+    shadowRadius: 8,
+    elevation: 20,
+    padding: 10,
+  },
+  CardView_Header_Global: {
+    flex: 6,
+    borderTopRightRadius: 50,
+    borderTopLeftRadius: 50,
+    backgroundColor: "white",
+    shadowColor: Global_Colors.dropshedow,
+
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.9,
+    shadowRadius: 8,
+    elevation: 20,
+  },
+  TabBarIcon: {
+    height: 19.72,
+    width: 19.72,
+  },
+  CardView_Global_flex1: {
+    flex: 1,
+    borderTopRightRadius: 50,
+    borderTopLeftRadius: 50,
+    backgroundColor: "white",
+    shadowColor: Global_Colors.dropshedow,
+
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.9,
+    shadowRadius: 8,
+    elevation: 20,
+  },
+  Justifycontent_Center: {
+    justifyContent: "center",
+  },
+  Justifycontent_spaceBetween: {
+    justifyContent: "space-between",
+  },
+  Justifycontent_spaceEvenly: {
+    justifyContent: "space-evenly",
+  },
+  Justifycontent_spaceAround: {
+    justifyContent: "space-around",
+  },
+  Aligncontent_Center: {
+    alignContent: "center",
+  },
+
+  Selfalign_Center: {
+    alignSelf: "center",
+  },
+});
